@@ -1,0 +1,27 @@
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    
+    
+}
+label{
+    padding: 5px 5px 5px 5px;
+}
+input{
+    margin: 5px 5px 5px 5px;
+    padding: 5px 5px 5px 5px;
+    display: flex;
+
+}
+
+h1{
+    text-align: center;
+}
+
+* body{
+    background-color: aquamarine;
+    font-family: 'Times New Roman', Times, serif;
+}
+

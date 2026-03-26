@@ -1,0 +1,43 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'table.css' %}">
+    <title>Document</title>
+</head>
+<body>
+    <div class="table"><table border="1">
+        <tr>
+            <th>NAME</th> 
+            <th>AGE</th>
+            <th>DOB</th>
+            <th>EMAIL</th>
+            <th>EMP_ID</th>
+        </tr>
+        {% for emp in employee %}
+        <tr>
+            <td>{{emp.name}}</td>
+            <td>{{emp.age}}</td>
+            <td>{{emp.dob}}</td>
+            <td>{{emp.email}}</td>
+            <td>{{emp.emp_id}}</td>
+            <td><a href="{% url 'delete'  emp.id %}"><button >DELETE</button></td></a>
+            <td><a href="{% url 'update'  emp.id %}"><button >UPDATE</button></td></a>
+            
+        </tr>
+        {% endfor %}
+    </table>
+    </div>
+    <p style="text-align: center;">create new employee:<a href="{% url 'get_data' %}"><button>CREATE</button></a></p>
+    <div style="text-align: center;">
+        {% if messages %}
+    {% for message in messages %}
+    <p style="color:rgb(47, 0, 255);">{{ message }}</p>
+    {% endfor %}
+    {% endif %}
+    </div>
+    
+</body>
+</html>

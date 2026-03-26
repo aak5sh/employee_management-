@@ -1,0 +1,16 @@
+table{
+    text-align: center; 
+    background-color: rgb(139, 204, 218);
+    
+}
+
+.table{
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+    
+    
+}
+body{
+    background-color: aquamarine;
+}
